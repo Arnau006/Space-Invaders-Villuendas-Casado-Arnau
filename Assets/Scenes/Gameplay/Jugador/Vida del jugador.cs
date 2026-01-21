@@ -51,4 +51,10 @@ public class Vidadeljugador : MonoBehaviour
             livesText.text = "HP: " + currentLives.ToString();
         }
     }
+    public void KillPlayer()
+    {
+        currentLives = 0;   
+        UpdateLivesUI();        
+        Destroy(gameObject);   
+    }
 }

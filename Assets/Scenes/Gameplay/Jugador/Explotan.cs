@@ -27,7 +27,7 @@ public class Explotan : MonoBehaviour
                 int points = 0;
                 string enemyName = enemigo.gameObject.name.ToLower();
 
-                if (enemyName.Contains("quinta fila") || enemyName.Contains("quarta fila"))
+                if (enemyName.Contains("quinta fila") || enemyName.Contains("cuarta fila"))
                 {
                     points = 10;
                 }
